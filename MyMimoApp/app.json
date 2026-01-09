@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "MyMimoApp",
+    "slug": "MyMimoApp",
+    "android": {
+      "package": "com.mymimoapp"
+    }
+  }
+}
